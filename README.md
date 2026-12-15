@@ -1,5 +1,7 @@
 # Broodscale Scouting
 
+> **Dónde está montado cada componente** (servicios, nombres, cuentas, claves, cómo publicar): [`INFRAESTRUCTURA.md`](INFRAESTRUCTURA.md).
+
 Página web sencilla (GitHub Pages) con el scouting de **Broodscale** en Modern: las 75 más comunes de los últimos 15 días, sus variantes y cómo orientarlas.
 
 - **Datos**: mtgtop8, arquetipo "Broodscale Bloodchief" (a=2387), todas las listas de la ventana.
